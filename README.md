@@ -28,3 +28,4 @@ Steps I follow when solving math-based code problems:
 4. **Code the Solution** – Write code using the Math object.
 5. **Test the Code** – Use `console.log()` to check if the output is correct.
 6. **Review & Refactor** – Clean up code and improve readability.
+# Task-4.1
